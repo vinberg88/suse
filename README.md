@@ -3,7 +3,7 @@
  <img width="800" height="300" alt="opensuse" src="https://github.com/user-attachments/assets/874af5be-29b8-4d7e-b191-ceb6c037afe6" />
 </p>
 
-# 🦎 OpenSUSE TUMBELWEED or LEAP 16 for WSL
+# 🦎 OpenSUSE TUMBELWEED or LEAP 16.1 for WSL
 
 Easy way to install OpenSUSE TUMBELWEED. Open Powershell and copy and paste this.
 
@@ -11,7 +11,7 @@ wsl --install openSUSE-Tumbleweed --name OpenSUSE
 
 Easy way to install OpenSUSE Leap 16. Open Powershell and copy and paste this.
 
-wsl --install openSUSE-Leap-16.0 --name OpenSUSE-Leap
+wsl --install -d openSUSE-Leap-16.1 --name Opensuse
 
 ![openSUSE](https://img.shields.io/badge/openSUSE-Tumbleweed-73BA25?style=for-the-badge&logo=opensuse&logoColor=white)
 ![openSUSE Leap](https://img.shields.io/badge/openSUSE-Leap%2016-173F4F?style=for-the-badge&logo=opensuse&logoColor=white)
@@ -22,6 +22,46 @@ wsl --install openSUSE-Leap-16.0 --name OpenSUSE-Leap
 > This repository is a practical desktop lab for running **openSUSE Tumbleweed** and **openSUSE Leap** inside **WSL2**, with desktop environments such as **KDE Plasma, GNOME, Xfce, LXQt, Budgie and Deepin**.
 
 The goal is simple: start with a clean openSUSE WSL installation, choose the desktop you want, and turn it into a useful Linux desktop environment without replacing Windows.
+
+---
+
+How to install Gnome via Leap 16.1 - Windows - Linux - YouTUBE - GITHUB - 2026
+
+You can find OpenSUSE LEAP 16.1 via powershell by typing this in console: wsl --install -d openSUSE-Leap-16.1 --name Opensuse
+
+How to install Gnome via OpenSUSE LEAP 16.1 - WSL - TEXT
+Coming ZONE...
+
+How to install Gnome via OpenSUSE LEAP 16.1 - WSL - MOVIE
+Coming ZONE...
+
+<p align="center">
+  <a href="https://github.com/vinberg88/suse/blob/main/Opensuse-Leap16.1-KDE.txt">
+<img width="1920" height="1080" alt="Opensuse-Leap-16 1-GNOME" src="https://github.com/user-attachments/assets/afc95965-7992-4289-a403-e70fe21055aa" />
+</p>
+
+About OpenSUSE LEAP 16.1 - https://get.opensuse.org/leap/16.1
+
+A brand new way of building openSUSE and a new type of a hybrid Linux distribution. Leap uses
+source from SUSE Linux Enterprise (SLE), which gives Leap a level of stability unmatched by
+other Linux distributions, and combines that with community developments to give users, developers
+and sysadmins the best stable Linux experience available. OpenSUSE LEAP is not a Rolling releas.
+
+About Gnome Desktop - https://www.gnome.org
+
+Every part of GNOME has been designed to make it simple and easy to use. The Activities Overview is
+a simple way to access all your basic tasks. A press of a button is all it takes to view your open
+windows, launch applications, or check if you have new messages. Having everything in one convenient place
+means you don’t have to learn your way around a maze of different technologies. Every aspect of GNOME
+has been crafted to fit together as a harmonious whole, providing a consistent and integrated experience.
+Our attention to detail means a smooth and polished product that lets you do the things you want without 
+getting in the way. GNOME is satisfying to use and beautiful to behold.
+
+You Can Find More Stuff here About WSL - X410 - Windows 11 - Linux - 2026
+
+https://github.com/vinberg88
+
+Regards Mattias Vinberg - OpenSUSE LEAP 16.1 - WSL - X410 - Windows - Linux - GNOME - 2026
 
 ---
 
