@@ -6,7 +6,7 @@ How to install Gnome via OpenSUSE LEAP 16.1 - WSL - TEXT
 https://github.com/vinberg88/suse/blob/main/Opensuse-Leap-16.1-GNOME.txt
 
 How to install Gnome via OpenSUSE LEAP 16.1 - WSL - MOVIE
-Coming ZONE...
+https://www.youtube.com/watch?v=pPZ6X3QUpkc
                             
           ==== 
          ======             MEDIA - Mattias Vinberg - Stockholm - Sweden - DevOps - 2026
