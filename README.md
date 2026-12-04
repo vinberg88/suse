@@ -31,8 +31,7 @@ OpenSUSE LEAP 16.1 via powershell by typing this in console: wsl --install -d op
 
 Install OpenSUSE LEAP 16.1 - https://github.com/vinberg88/suse/blob/main/Opensuse-Leap-16.1-GNOME.txt
 
-How to install Gnome via OpenSUSE LEAP 16.1 - WSL - MOVIE
-Coming ZONE...
+Install Gnome via OpenSUSE LEAP 16.1- MOVIE - https://www.youtube.com/watch?v=pPZ6X3QUpkc
 
 <p align="center">
   <a href="https://github.com/vinberg88/suse/blob/main/Opensuse-Leap16.1-KDE.txt">
